@@ -20,7 +20,7 @@ def single_trial_plots(condition,trial,a_record,a_tilde_record,formant_record,pe
     plt.figure(condition + 'formants')
     plt.plot(formant_record[trial,:,0])
     plt.gca().set_prop_cycle(None) 
-    plt.plot(perturb_record[trial,:,0])
+    plt.plot(perturb_record[trial,:,0], color='red')
     plt.gca().set_prop_cycle(None) 
     plt.legend(['F1'])
     plt.xlabel('frame #')

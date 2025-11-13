@@ -101,7 +101,7 @@ def main(argv):
         model.artic_state_estimator.update()
         model.task_state_estimator.update(catch)
         
-        plot = False
+        plot = True
         if plot:
             if trial < model.auditory_perturbation.PerturbOnsetTrial-1:
                 condition = 'baseline'
@@ -121,6 +121,7 @@ def main(argv):
             #np.savetxt(write_path + 'articest_'+ datafile_name + '_' + str(trial) + '.csv',a_tilde_record[trial],delimiter=',')            
             #np.savetxt(write_path + 'task_'+ datafile_name + '_' + str(trial) + '.csv',x_record[trial],delimiter=',') 
             #np.savetxt(write_path + 'adotdot_'+ datafile_name + '_' + str(trial) + '.csv',a_dotdot_record[trial],delimiter=',')
+    plot = True
     if ntrials > 1 and plot:
         multi_trial_plots(formant_record, shift_record)
     plt.show()
